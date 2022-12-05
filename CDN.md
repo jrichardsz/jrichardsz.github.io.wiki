@@ -9,3 +9,8 @@
 ## firefox selenium docker python
 
 ![image](https://user-images.githubusercontent.com/3322836/205530236-72974410-b116-44f1-9d64-fc66ff089686.png)
+
+## log python selenium docker firefox
+
+![image](https://user-images.githubusercontent.com/3322836/205530438-b31dffcb-1ad6-43ac-a5bf-d8976701ab70.png)
+
