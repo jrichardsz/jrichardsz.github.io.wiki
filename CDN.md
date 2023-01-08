@@ -14,3 +14,6 @@
 
 ![image](https://user-images.githubusercontent.com/3322836/205530438-b31dffcb-1ad6-43ac-a5bf-d8976701ab70.png)
 
+## docker health check
+
+![image](https://user-images.githubusercontent.com/3322836/211176324-2664c668-c613-4d1a-b067-95d4ff4b5a79.png)
