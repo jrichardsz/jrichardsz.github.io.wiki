@@ -19,9 +19,25 @@
 ![image](https://user-images.githubusercontent.com/3322836/211176324-2664c668-c613-4d1a-b067-95d4ff4b5a79.png)
 
 ## here we go again
-![image](https://user-images.githubusercontent.com/3322836/212572596-7feaec3e-b714-4a41-aa10-0070126a1b2e.png)
+
+![image](https://user-images.githubusercontent.com/3322836/212573392-e41d2ebb-c2a5-45ec-bd30-5531646073e0.png)
 
 ## real time video analysis
 
 ![image](https://user-images.githubusercontent.com/3322836/212572673-c308898b-ada8-48c5-a253-8efc2e784117.png)
+
+## face detection on dektop
+
+![image](https://user-images.githubusercontent.com/3322836/212573222-43b788b3-5bcb-43b3-a573-f249251c30b1.png)
+
+## the brain conquer
+
+![image](https://user-images.githubusercontent.com/3322836/212573816-b3119d03-57d0-4d54-8fdb-59dd469f6ca7.png)
+
+## browser tabs research video 
+
+![image](https://user-images.githubusercontent.com/3322836/212574106-eb8e201a-4c84-48d2-b9fd-2f60f0bcfcfa.png)
+
+## explanation meme
+![image](https://user-images.githubusercontent.com/3322836/212576514-e22df18a-c8a6-4089-a312-9dbb2619777f.png)
 
