@@ -68,3 +68,7 @@ source: https://blog.systoolsgroup.com/google-releases-new-cloud-speech-to-text/
 ## change vosk model
 
 ![image](https://user-images.githubusercontent.com/3322836/213951787-ce62c664-2258-4244-a85c-6e0f9869715c.png)
+
+## defendere latin-english
+
+![image](https://user-images.githubusercontent.com/3322836/213952791-6bf6176e-3646-4cfa-b63c-159b86017669.png)
