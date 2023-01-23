@@ -45,6 +45,26 @@
 
 ![image](https://user-images.githubusercontent.com/3322836/213949407-6c0a0ed0-69cf-43bc-91d8-95186bc46f16.png)
 
+source: https://jujutsu-kaisen.fandom.com/es/wiki/T%C3%A9cnica_de_Discurso_Maldito
+
 ## transcription services
 
 ![image](https://user-images.githubusercontent.com/3322836/213950079-d52b94c6-3698-4344-84f6-9b77b0ea2da2.png)
+
+## speech to text
+
+![image](https://user-images.githubusercontent.com/3322836/213950358-0c4a02c5-5f10-4853-9a76-4048463301fb.png)
+
+## amazon transcribe
+
+![image](https://user-images.githubusercontent.com/3322836/213950551-497598a8-02dc-42f5-a6b0-e3dee989c832.png)
+
+## google speech to text
+
+![image](https://user-images.githubusercontent.com/3322836/213950718-6165f6c6-7cf2-4fd1-a9b4-4ceb0d07cc0f.png)
+
+source: https://blog.systoolsgroup.com/google-releases-new-cloud-speech-to-text/
+
+## change vosk model
+
+![image](https://user-images.githubusercontent.com/3322836/213951787-ce62c664-2258-4244-a85c-6e0f9869715c.png)
