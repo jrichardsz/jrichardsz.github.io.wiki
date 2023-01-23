@@ -41,3 +41,6 @@
 ## explanation meme
 ![image](https://user-images.githubusercontent.com/3322836/212576514-e22df18a-c8a6-4089-a312-9dbb2619777f.png)
 
+## cursed speeches
+
+![image](https://user-images.githubusercontent.com/3322836/213949407-6c0a0ed0-69cf-43bc-91d8-95186bc46f16.png)
