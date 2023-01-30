@@ -72,3 +72,12 @@ source: https://blog.systoolsgroup.com/google-releases-new-cloud-speech-to-text/
 ## defendere latin-english
 
 ![image](https://user-images.githubusercontent.com/3322836/213952791-6bf6176e-3646-4cfa-b63c-159b86017669.png)
+
+## Pelops 2 
+![image](https://user-images.githubusercontent.com/3322836/215394729-640ff221-7fab-4499-9dcd-62b294963b37.png)
+
+Godzilla Singular Point - Pelops 2
+
+## linux alias
+
+![image](https://user-images.githubusercontent.com/3322836/215395540-db9c1d5d-0921-4e77-9860-81e52cad3859.png)
