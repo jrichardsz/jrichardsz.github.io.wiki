@@ -81,3 +81,7 @@ Godzilla Singular Point - Pelops 2
 ## linux alias
 
 ![image](https://user-images.githubusercontent.com/3322836/215395540-db9c1d5d-0921-4e77-9860-81e52cad3859.png)
+
+## jarvis shell commands
+
+![image](https://user-images.githubusercontent.com/3322836/215396914-7a30f135-bbd6-4d4d-918e-0cd66005fea9.png)
