@@ -85,3 +85,18 @@ Godzilla Singular Point - Pelops 2
 ## jarvis shell commands
 
 ![image](https://user-images.githubusercontent.com/3322836/215396914-7a30f135-bbd6-4d4d-918e-0cd66005fea9.png)
+
+## api spa architecture
+
+![image](https://user-images.githubusercontent.com/3322836/216890297-fee8a338-3d6c-4a33-9039-91d50c36b38d.png)
+
+
+## angular uses webpack
+
+![image](https://user-images.githubusercontent.com/3322836/216892782-2e13997a-365e-4a6a-80d5-96c56c3b290f.png)
+
+## react dev url
+
+![image](https://user-images.githubusercontent.com/3322836/216893977-818be417-81a3-427e-9b8a-6e57724bfc4e.png)
+
+
