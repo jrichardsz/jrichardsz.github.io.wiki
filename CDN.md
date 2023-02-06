@@ -100,3 +100,6 @@ Godzilla Singular Point - Pelops 2
 ![image](https://user-images.githubusercontent.com/3322836/216893977-818be417-81a3-427e-9b8a-6e57724bfc4e.png)
 
 
+## npm run build
+
+![image](https://user-images.githubusercontent.com/3322836/216895831-6a1ba828-4131-45f1-b6da-e0166254d8d9.png)
