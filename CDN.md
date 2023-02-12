@@ -103,3 +103,7 @@ Godzilla Singular Point - Pelops 2
 ## npm run build
 
 ![image](https://user-images.githubusercontent.com/3322836/216895831-6a1ba828-4131-45f1-b6da-e0166254d8d9.png)
+
+## devops in less tan 3 min
+
+![image](https://user-images.githubusercontent.com/3322836/218327983-7ee62685-58af-493d-a335-4ff0e12ab80c.png)
