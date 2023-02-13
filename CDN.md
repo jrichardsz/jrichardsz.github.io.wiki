@@ -116,3 +116,19 @@ Godzilla Singular Point - Pelops 2
 
 ![image](https://user-images.githubusercontent.com/3322836/218337616-2c8e8182-a92c-4b89-9932-4c5aed978c86.png)
 
+## c# Im here
+
+![image](https://user-images.githubusercontent.com/3322836/218348887-7f6933ff-f109-423f-bb10-8d4118c58514.png)
+
+## HEROKU DEV CENTER
+
+![image](https://user-images.githubusercontent.com/3322836/218349641-6154de63-b2b5-4195-a607-f182e1c7629e.png)
+
+## iis administrator
+
+![image](https://user-images.githubusercontent.com/3322836/218350937-2dc022a1-9844-4785-a307-0bc2fda9d649.png)
+
+## sh to Dockerfile
+
+![image](https://user-images.githubusercontent.com/3322836/218352502-a1efc340-d967-48b8-a0e6-a77976dfbcdd.png)
+
