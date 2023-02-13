@@ -106,4 +106,13 @@ Godzilla Singular Point - Pelops 2
 
 ## devops in less tan 3 min
 
-![image](https://user-images.githubusercontent.com/3322836/218327983-7ee62685-58af-493d-a335-4ff0e12ab80c.png)
+![image](https://user-images.githubusercontent.com/3322836/218328417-1f49dec6-b5f5-4d90-9674-7b8d49115296.png)
+
+## Dont use windows
+
+![image](https://user-images.githubusercontent.com/3322836/218336677-303c9463-935c-4dee-b1ff-f6ffeb0f0c45.png)
+
+## Open source API & SPA Architecture
+
+![image](https://user-images.githubusercontent.com/3322836/218337616-2c8e8182-a92c-4b89-9932-4c5aed978c86.png)
+
