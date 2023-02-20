@@ -132,3 +132,16 @@ Godzilla Singular Point - Pelops 2
 
 ![image](https://user-images.githubusercontent.com/3322836/218352502-a1efc340-d967-48b8-a0e6-a77976dfbcdd.png)
 
+## the matrix
+
+![image](https://user-images.githubusercontent.com/3322836/219986837-c3feb363-10af-4233-928a-b19cae6a11dd.png)
+
+## kirito connected 
+
+![image](https://user-images.githubusercontent.com/3322836/219987185-2bf95e1f-5eb0-4ebd-9b57-ff300f582aec.png)
+
+## joystick
+
+![image](https://user-images.githubusercontent.com/3322836/219988334-d415c0c1-5521-4a16-9f9d-bff48c5cba1f.png)
+
+
