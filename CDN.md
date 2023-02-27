@@ -152,4 +152,56 @@ Godzilla Singular Point - Pelops 2
 
 ![image](https://user-images.githubusercontent.com/3322836/221449845-252c9c0b-ae1f-4231-b21b-804abab5ecdf.png)
 
+## simple web architecture
 
+![image](https://user-images.githubusercontent.com/3322836/221452748-77480a95-d6f9-4286-a1e7-6ae5117febdf.png)
+
+## direct dependencies
+
+![image](https://user-images.githubusercontent.com/3322836/221452800-6a68c9c7-7c52-49c5-837d-b0a3fde49fe1.png)
+
+## source code location
+
+![image](https://user-images.githubusercontent.com/3322836/221452845-44f040fc-9fe8-4b73-a6f1-1a82b4ee6148.png)
+
+## sequence diagram
+
+![image](https://user-images.githubusercontent.com/3322836/221452972-8f28eedf-fff0-4d30-b2d7-5d2d43a3311b.png)
+
+## flow diagram
+
+![image](https://user-images.githubusercontent.com/3322836/221453242-79606b24-fcff-41d9-b2fd-f43b58f78f0d.png)
+
+## env vars desc
+
+![image](https://user-images.githubusercontent.com/3322836/221453996-60344fc1-a13a-493d-a528-cf1089ac5537.png)
+
+## base url
+
+![image](https://user-images.githubusercontent.com/3322836/221454821-cc0856b7-d791-4329-a6a2-a522f81a21b6.png)
+
+## api spec
+
+![image](https://user-images.githubusercontent.com/3322836/221456916-132abb61-33d3-4442-abcf-73e51a459925.png)
+
+## High Level Layered Diagram
+
+![image](https://user-images.githubusercontent.com/3322836/221458626-3a3a1c46-5385-4721-a42f-255dbce7b7cb.png)
+
+## Request Driven Integration Diagram
+
+![image](https://user-images.githubusercontent.com/3322836/221459654-4cb6e2f1-3f78-4327-8a63-202c42ffbfe2.png)
+
+![image](https://user-images.githubusercontent.com/3322836/221459792-6f23c022-22aa-45cb-95fc-fcbf95381c5b.png)
+
+## Infrastructure Deployment & Networking Diagram
+
+![image](https://user-images.githubusercontent.com/3322836/221459974-1d5c9cdf-42db-4aa3-9e1d-45070197475d.png)
+
+## Security Diagram
+
+![image](https://user-images.githubusercontent.com/3322836/221460061-da844d3a-71ac-483d-bafe-78c72404d44a.png)
+
+## data model
+
+![image](https://user-images.githubusercontent.com/3322836/221460524-6fafebb3-a4b2-46b4-84bb-4a7fd0ba5e02.png)
