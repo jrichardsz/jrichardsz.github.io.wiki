@@ -144,4 +144,12 @@ Godzilla Singular Point - Pelops 2
 
 ![image](https://user-images.githubusercontent.com/3322836/219988334-d415c0c1-5521-4a16-9f9d-bff48c5cba1f.png)
 
+## technical debt
+
+![image](https://user-images.githubusercontent.com/3322836/221445435-6a7aca56-8a55-4168-a207-4c532ca26549.png)
+
+## coworker leaves
+
+![image](https://user-images.githubusercontent.com/3322836/221449845-252c9c0b-ae1f-4231-b21b-804abab5ecdf.png)
+
 
