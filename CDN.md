@@ -221,3 +221,7 @@ Godzilla Singular Point - Pelops 2
 
 ![image](https://user-images.githubusercontent.com/3322836/224586690-404d2164-dd10-4371-bfbc-93b9f0f25547.png)
 
+## How to properly document your system integrations
+
+![image](https://user-images.githubusercontent.com/3322836/224588811-2c51c66a-199c-41f7-9732-34c84801ac15.png)
+
