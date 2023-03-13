@@ -209,3 +209,6 @@ Godzilla Singular Point - Pelops 2
 ## undocumented code
 
 ![image](https://user-images.githubusercontent.com/3322836/221461914-fe822b9c-0601-4009-ad21-3c87172c73fe.png)
+
+## user details in excel
+![image](https://user-images.githubusercontent.com/3322836/224584129-e004dd44-b02e-49d9-8a28-1e9eda181133.png)
