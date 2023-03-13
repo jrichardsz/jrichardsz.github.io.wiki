@@ -212,3 +212,12 @@ Godzilla Singular Point - Pelops 2
 
 ## user details in excel
 ![image](https://user-images.githubusercontent.com/3322836/224584129-e004dd44-b02e-49d9-8a28-1e9eda181133.png)
+
+
+## excel to google cloud directory
+![image](https://user-images.githubusercontent.com/3322836/224584670-b1a79810-0c4b-4edd-880a-921da993dba2.png)
+
+## mapping integration as event driven
+
+![image](https://user-images.githubusercontent.com/3322836/224586690-404d2164-dd10-4371-bfbc-93b9f0f25547.png)
+
