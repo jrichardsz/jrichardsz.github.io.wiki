@@ -225,3 +225,11 @@ Godzilla Singular Point - Pelops 2
 
 ![image](https://user-images.githubusercontent.com/3322836/224588811-2c51c66a-199c-41f7-9732-34c84801ac15.png)
 
+## aws lambda
+
+![image](https://user-images.githubusercontent.com/3322836/226233841-992a9d4b-27a3-4988-90d5-e1fc33b21c4d.png)
+
+## aws cheap devops
+
+![image](https://user-images.githubusercontent.com/3322836/226238044-0dca953a-6f9a-4e06-96b5-2c984ee6d6bc.png)
+
